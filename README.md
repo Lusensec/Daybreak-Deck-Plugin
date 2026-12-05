@@ -2,13 +2,24 @@
 
 破晓·工具箱 插件 zip 包合集。
 
-每个子目录对应一个插件，内含可直接导入的 `.zip` 文件。
+- GitHub：<https://github.com/Lusensec/Daybreak-Deck-Plugin>
+- Gitee：<https://gitee.com/lusensec/Daybreak-Deck-Plugin>
+
+## 仓库结构
+
+```
+README.md
+RSSHub-plugin/
+└── RSSHub-plugin.zip
+```
+
+每个子目录对应一个插件，根目录直接放可导入的 `.zip` 包。仓库只托管 zip 文件，插件源码（`main.py`、`plugin.json`、`selftest.py` 等）仅本地保留，不随仓库上传。
 
 ## 插件列表
 
-| 插件 | 目录 | 说明 |
-|---|---|---|
-| RSSHub 订阅读取 | [RSSHub-plugin/](RSSHub-plugin/) | 通过 RSSHub 路由抓取订阅源，输出结构化条目列表 |
+| 插件 | 目录 | 直接下载 | 说明 |
+|---|---|---|---|
+| RSSHub 订阅读取 | [RSSHub-plugin/](RSSHub-plugin/) | [RSSHub-plugin.zip](RSSHub-plugin/RSSHub-plugin.zip) | 通过 RSSHub 路由抓取订阅源，输出结构化条目列表 |
 
 ## 使用方式
 
