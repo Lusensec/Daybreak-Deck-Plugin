@@ -1,0 +1,7 @@
+# 插件源码不上传
+*.py
+plugin.json
+selftest.py
+
+# 项目配置
+.trae/
