@@ -40,7 +40,7 @@ WeCom-plugin/
 
 ## 参数说明（WeCom-plugin）
 
-输入输出参数概览，完整说明见 [WeCom-plugin/README.md](WeCom-plugin/README.md)。
+输入输出参数概览。
 
 | 参数 | 类型 | 必填 | 说明 |
 |---|---|---|---|
