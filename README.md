@@ -46,7 +46,7 @@ WeCom-plugin/
 |---|---|---|---|
 | `webhook` | string | **是** | 群机器人 Webhook 地址，或其中的 `key` 值 |
 | `msgtype` | enum | 否 | `text`（默认）/ `markdown` / `markdown_v2` |
-| `content` | string | **是** | 消息内容，text 最长 2048 字节，markdown 最长 4096 字节 |
+| `content` | string | 否 | 消息内容，text 最长 2048 字节，markdown 最长 4096 字节 |
 | `mentioned_list` | string | 否 | 提醒成员 userid，逗号分隔，`@all` 全员；仅 text |
 | `mentioned_mobile_list` | string | 否 | 提醒成员手机号，逗号分隔；仅 text |
 
